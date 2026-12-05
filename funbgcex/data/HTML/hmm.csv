@@ -462,6 +462,7 @@ Oxysterol_BP,oxysterol-binding protein,,,Pfam,PF01237.21
 P_proprotein,kexin protease,,#0096FF,Pfam,PF01483.23
 p450,cytochrome P450 monooxygenase,,#FF8AD8,Pfam,PF00067.25
 P5CR_dimer,pyrroline-5-carboxylate reductase,,#531B93,Pfam,PF14748.9
+PALP,PLP-containing enzyme,,#73FCD6,Pfam,PF00291.33
 PAP2_3,,,,Pfam,PF14378.9
 Patched,,,,Pfam,PF02460.21
 PatF,,,,MyHMM,
